@@ -40,7 +40,7 @@
   "author": "Marcuth",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^25.5.2",
+    "@types/node": "^26.0.1",
     "@vitest/coverage-v8": "^4.1.3",
     "eslint": "^10.2.0",
     "eslint-config-prettier": "^10.1.8",
